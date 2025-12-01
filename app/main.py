@@ -7,6 +7,7 @@ import re
 from . import crud, schemas, models, distribution
 from .database import engine, get_db
 
+
 # Создаем таблицы
 models.Base.metadata.create_all(bind=engine)
 
